@@ -1,0 +1,16 @@
+{
+  "name": "abdulrehman-frontend",
+  "version": "1.0.0",
+  "description": "backend pratice",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "backend",
+    "practice",
+    "javascript"
+  ],
+  "author": "Abdulrehman",
+  "license": "ISC"
+}
